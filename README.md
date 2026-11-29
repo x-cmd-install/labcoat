@@ -14,11 +14,11 @@ x install labcoat
 
 ## Code insight
 
-Total: **4,701** lines of code across **50** files in the top 5 languages.
+Total: **4,757** lines of code across **51** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 4,291 | 338 | 899 | 26 |
+| Go | 4,347 | 345 | 911 | 27 |
 | Nix | 366 | 55 | 61 | 16 |
 | Makefile | 42 | 2 | 9 | 1 |
 | Toml | 2 | 1 | 0 | 1 |
@@ -35,18 +35,18 @@ Total: **4,701** lines of code across **50** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 46 · **Open PRs**: 0 · **Closed issues**: 4 · **Open issues**: 3 · **Commits**: 111
+- **Releases**: 0 · **Merged PRs**: 47 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 2 · **Commits**: 112
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-09-29 | 0 | 1 | 0 | 0 | 1 | 1 |
-| 90d | 2026-08-30 | 0 | 3 | 0 | 0 | 1 | 3 |
-| last180d | 2026-06-01 | 0 | 6 | 0 | 1 | 1 | 6 |
-| 360d | 2025-12-03 | 0 | 18 | 0 | 2 | 2 | 25 |
-| last720d | 2024-12-08 | 0 | 35 | 0 | 4 | 3 | 42 |
+| 30d | 2026-10-30 | 0 | 1 | 0 | 1 | 0 | 1 |
+| last60d | 2026-09-30 | 0 | 2 | 0 | 1 | 0 | 1 |
+| 90d | 2026-08-31 | 0 | 4 | 0 | 1 | 0 | 4 |
+| last180d | 2026-06-02 | 0 | 7 | 0 | 2 | 0 | 7 |
+| 360d | 2025-12-04 | 0 | 19 | 0 | 3 | 1 | 23 |
+| last720d | 2024-12-09 | 0 | 36 | 0 | 5 | 2 | 43 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for labcoat lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:48:50Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:22:01Z._
